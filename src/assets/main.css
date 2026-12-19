@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Mali', ui-rounded, system-ui, sans-serif;
+  --color-paper: #fff7f1;
+  --color-bar: #fffbfa;
+  --color-ink: #2e2425;
+  --color-clay: #8e7068;
+  --color-ash: #7c7c7c;
+  --color-mist: #d9d5d4;
+  --color-link: #0075a8;
+  --color-tag: #3b5387;
+  --color-vote: #ff5c74;
+}
+
+@layer base {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+  }
+}
